@@ -1,0 +1,17 @@
+{
+    "name": "hezzyt/lab-3",
+    "autoload": {
+        "psr-4": {
+            "LabComposer\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "HEEZYT",
+            "email": "Andrij.lunnuk2@gmail.com"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.10"
+    }
+}
